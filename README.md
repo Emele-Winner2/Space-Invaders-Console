@@ -92,6 +92,7 @@ To replicate this project in STM32CubeIDE, configure your `.ioc` file with the f
 2. **Audio Integration:** Fully hook up timer PWM tone functions (`playLaser`, `playInvaderStep`) to trigger dynamically during game events.
 3. **Bug Fixes & Polish:** Fine-tune collision boundary edge cases and optimize accelerometer tilt jitter thresholds.
 4. **Score Tracking & Win Condition:** Implement an on-screen score counter and a win celebration state.
+5. **Using DMA: to handle ssd1306 visual updates to boost performance.
 
 ```
 
