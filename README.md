@@ -97,3 +97,5 @@ To replicate this project in STM32CubeIDE, configure your `.ioc` file with the f
 ```
 
 ```
+<img width="3996" height="2955" alt="IMG_20261026_121442" src="https://github.com/user-attachments/assets/485a07ae-96ef-4ba7-abd3-0493431c2fa1" />
+<img width="4652" height="2522" alt="IMG_20261031_132241" src="https://github.com/user-attachments/assets/a76a4f2b-7f1c-48dc-b0ce-7b31da1a3197" />
